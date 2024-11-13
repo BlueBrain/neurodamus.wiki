@@ -8,7 +8,7 @@ Let's consider arrays of 20 DOUBLE elements. Yes, double as Python does internal
 
 To avoid internal intermediate lists, we use a generator for N numbers, and keep results in a list of 200k such arrays
 
-### Experiment:
+**Experiment:**
 ```
 def randoms(x):
     for _ in range(x):
@@ -51,13 +51,13 @@ peak memory: 640.11 MiB, increment: 9.78 MiB
 peak memory: 640.25 MiB, increment: 13.66 MiB
 1.24 s ± 14.7 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
 ```
-### Observations:
+**Observations:**
 
 Even at such low length, these compact structures are still much more efficient.
 
 From plain list to array.array we see 4x in average, and wrt numpy we see 10-15x
 
-### Conclusions:
+**Conclusions:**
 
 The story might be different for structured arrays, but in a plain 1D array there is no doubt, array.array can help us achieve quite significant mem savings, keeping the same functionality (e.g. resize).
 
