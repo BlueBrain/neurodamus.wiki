@@ -46,9 +46,7 @@ neurodamus
 ```
 
 Without Save-Restore, the workflow of full simulation looks like following:
-```
-diagram here
-```
+![image](https://github.com/user-attachments/assets/d52e3b83-0d9f-4afc-a53e-5e29a118e01e)
 
 In the above workflow we are using CoreNEURON to run full simulation workflow for simulation of 3000 msec. 
 
