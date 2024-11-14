@@ -46,7 +46,8 @@ neurodamus
 ```
 
 Without Save-Restore, the workflow of full simulation looks like following:
-![image](https://github.com/user-attachments/assets/d52e3b83-0d9f-4afc-a53e-5e29a118e01e)
+
+![image](https://github.com/user-attachments/assets/969e1501-d996-4a56-9b33-58bf86f51b6f)
 
 In the above workflow we are using CoreNEURON to run full simulation workflow for simulation of 3000 msec. 
 
@@ -64,6 +65,7 @@ srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --restore=<pa
 ```
 srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --restore=<path-y>/output/checkpoint
 ```
+![image](https://github.com/user-attachments/assets/9675c6e7-4695-459d-b89d-c1dbf3843221)
 
 **Important Note:**
 
