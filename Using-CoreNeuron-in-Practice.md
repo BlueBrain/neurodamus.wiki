@@ -61,7 +61,7 @@ srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --save=<path-
 ```
 srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --restore=<path-x>/output/checkpoint --save=<path-y>/output/checkpoint
 ```
-* Part III : This is last step of the simulation. We are now restoring simulation from <path-y>/output/checkpoint directory (i.e. from 2000 msec) and continuing simulation until 3000 msec. As there won't be further simulations, we are not saving the state of simulation at 3000 msec.
+* Part III : This is the last step of the simulation. We are now restoring simulation from <path-y>/output/checkpoint directory (i.e. from 2000 msec) and continuing simulation until 3000 msec. As there won't be further simulations, we are not saving the state of simulation at 3000 msec.
 ```
 srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --restore=<path-y>/output/checkpoint
 ```
@@ -71,7 +71,7 @@ srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --restore=<pa
 
 * Save directory must be immediate sub-directory of `output` directory
 * The data folder `coreneuron_input` directories are necessary for subsequent simulations. So do not remove coreneuron_input directories until you finish all simulations.
-* `coreneuron_input folder` will be deleted at the end of the last restore.
+* `coreneuron_input folder` will be automatically deleted at the end of the last restore.
 
 # FAQ
 * Simulation is terminating with "Out of Memory" error on KNL
