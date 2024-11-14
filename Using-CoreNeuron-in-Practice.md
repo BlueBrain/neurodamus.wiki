@@ -72,3 +72,22 @@ srun <srun params> special -mpi -python $NEURODAMUS_PYTHON/init.py --restore=<pa
 * Save directory must be immediate sub-directory of `output` directory
 * The data folder `coreneuron_input` directories are necessary for subsequent simulations. So do not remove coreneuron_input directories until you finish all simulations.
 * `coreneuron_input folder` will be deleted at the end of the last restore.
+
+# FAQ
+* Simulation is terminating with "Out of Memory" error on KNL
+
+Skylake nodes have 384GB per node of DRAM whereas KNLs have only 96GB of memory. Hence, your simulation may not run on KNL if you are using same number of node as Skylake partition. You can increase number of nodes on KNL with an extra slurm job script option "#SBATCH --qos=bigjob" and increase node count up to 96 nodes.
+
+* What are expected performance improvements?
+
+This depends on model but here are some examples and execution time comparisons:
+
+  * Simulation of 400 cells for 200 msec (from András Ecker):
+    * On single Skylake node : SpeedUp 4.5x
+    * On single KNL node : SpeedUp 5.9x
+
+  * Simulation of 400 cells for 400 msec (from Oren Amsalem):
+    * On single Skylake node : SpeedUp 4.8x
+    * On single KNL node : SpeedUp 9.7x
+
+
