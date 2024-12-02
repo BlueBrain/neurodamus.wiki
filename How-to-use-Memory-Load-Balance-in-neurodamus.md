@@ -14,4 +14,6 @@ So, for example, let's say you want to distribute over 100 ranks, you can run `n
 
 Keep in mind that the program will automatically create a new correct allocation file if the number of ranks in the execution do not correspond to any allocation file present in the directory.
 
+If this procedure still fails, it might be necessary to rebalance the rank assignment in post-processing. To do so, please refer to the `memory_load_balance.rst` file you can find in the `docs` directory of this repo.
+
 
